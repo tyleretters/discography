@@ -1,4 +1,36 @@
 [[release]]
+title = 'REMEMBRANCER 5: "PER ASPERA AD ASTRA"'
+project = 'DJ STUXNET'
+released = "02026-11-28"
+type = 'Mix'
+format = 'Digital'
+role = 'DJ'
+label = 'Intertext'
+mp3 = true
+wav = true
+trackIds = [
+  'Ego Death (feat. Steve Vai) by Polyphia',
+  "L'exquisite Douleur by Being As An Ocean",
+  'Like Love by The Amity Affliction',
+  'Renegades of Funk by Rage Against the Machine',
+  'A Particular Proclivity for Pain by Chiodos',
+  'Love On a Real Train (Risky Business) [Re-Recorded Version] by Tangerine Dream',
+  'Escape From Hellview by CKY',
+  'Killshot by Ben Frost',
+  'Aerials by System Of A Down',
+  'Into Oblivion by Lamb of God',
+  'Beautiful by Eminem',
+  'This Is Not a Prayer by Uniform',
+]
+notes = 'None.'
+credits = 'STUXNET is Tyler Etters.'
+
+[[release.tracks]]
+number = 1
+title = 'REMEMBRANCER 5: "PER ASPERA AD ASTRA"'
+length = "01:00:58"
+
+[[release]]
 title = 'REMEMBRANCER 4: "FORTES FORTUNA ADIUVAT"'
 project = 'DJ STUXNET'
 released = "02026-11-22"

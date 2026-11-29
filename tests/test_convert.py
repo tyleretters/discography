@@ -339,5 +339,5 @@ class TestDiscographyToml:
             for stream in enriched.get("streams", []):
                 ids.append(stream["id"])
         fingerprint = hashlib.sha256("".join(ids).encode("utf-8")).hexdigest()
-        assert len(ids) == 911
-        assert fingerprint == "648f129f338fc8cc1ab568bb48c05691dab2d7751e071ebb20c201611ac8655d"
+        assert len(ids) == 913
+        assert fingerprint == "f934fb991103becdfcef403807c8fa5b06b617ea3be0515a30b783aa24959acb"
