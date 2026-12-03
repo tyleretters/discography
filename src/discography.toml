@@ -1,4 +1,53 @@
 [[release]]
+title = 'REMEMBRANCER 6'
+project = 'DJ STUXNET'
+released = "02026-12-02"
+type = 'Mix'
+format = 'Digital'
+role = 'DJ'
+label = 'Intertext'
+mp3 = true
+wav = true
+trackIds = [
+  'Butterfly by Unto Others',
+  'Ritual by The Warning',
+  'End of You by Poppy, Amy Lee & Courtney LaPlante',
+  'Walk Thru Time by Space Buddha',
+  'Azadi (feat. NAVA) by Charlotte de Witte',
+  'Say It Right by Nelly Furtado',
+  'Sweet Harmony (Matthew Kramer Club Mix) by Free Love Commune',
+  'In Darkness Radiant by Stuxnet',
+  'Coat Check Dream Song by Bright Eyes',
+  'Come See by Belong',
+  'Ancient Sanctuary - Megabot#33 by Lorien Testard',
+  'The Days of the Phoenix by AFI',
+  'Dance Macabre by Ghost',
+  'Koyaanisqatsi by Philip Glass',
+  'Poison Heart by Ramones',
+  'Rhythm of the Night by Corona',
+  'Straight Up by Paula Abdul',
+  'Mean Low Water by 65daysofstatic',
+  'Nice and Blue, Pt. 2 by mewithoutYou',
+  "That's the Way the World Goes Round by John Prine",
+  'Die for You by From Ashes to New',
+  'Running Up That Hill (Violin) by Dramatica',
+  '1, 2 Step (feat. Missy Elliott) by Ciara',
+  'Space Song by Beach House',
+  'I Will Rise by Bonfire',
+  'Crowner by LEVEL NINE & Cosmograph',
+  'eyes by LEVEL NINE & Cosmograph',
+  'Love From The Other Side by Fall Out Boy',
+  'A Brief Moment of Clarity Broke Through the Deafening Hum, But It Was Too Late by Red Sparowes',
+  'Strobe by deadmau5',
+  'Damaged (Antilllas Remix Radio Edit) by Plummet',
+  'Cosmic Baby (Dreamdance Mix) by Astral Injection',
+  'Kernkraft 300 (Epic Alliance Dub) [Attrax vs. Sigma M.] by Attrax & Sigma M.',
+  'Searching for Tomorrow by Coheed and Cambria',
+]
+notes = 'None.'
+credits = 'STUXNET is Tyler Etters.'
+
+[[release]]
 title = 'REMEMBRANCER 5: "PER ASPERA AD ASTRA"'
 project = 'DJ STUXNET'
 released = "02026-11-28"
