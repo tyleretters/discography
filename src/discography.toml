@@ -1,4 +1,37 @@
 [[release]]
+title = 'REMEMBRANCER 6'
+project = 'DJ STUXNET'
+released = "02026-12-02"
+type = 'Mix'
+format = 'Digital'
+role = 'DJ'
+label = 'Intertext'
+mp3 = true
+wav = true
+trackIds = [
+  'Coat Check Dream Song by Bright Eyes',
+  'Come See by Belong',
+  'Butterfly by Unto Others',
+  'Ritual by The Warning',
+  'End of You by Poppy, Amy Lee & Courtney LaPlante',
+  'Walk Thru Time by Space Buddha',
+  'Azadi (feat. NAVA) by Charlotte de Witte',
+  'Say It Right by Nelly Furtado',
+  'In Darkness Radiant by Stuxnet',
+  'Ancient Sanctuary - Megabot#33 by Lorien Testard',
+  'The Days of the Phoenix by AFI',
+  'Dance Macabre by Ghost',
+  'Koyaanisqatsi by Philip Glass',
+  'Poison Heart by Ramones',
+  'Rhythm of the Night by Corona',
+  "It Wasn't Me (feat. Ricardo Ducent) by Shaggy",
+  'Straight Up by Paula Abdul',
+  'Mean Low Water by 65daysofstatic',
+]
+notes = 'None.'
+credits = 'STUXNET is Tyler Etters.'
+
+[[release]]
 title = 'REMEMBRANCER 5: "PER ASPERA AD ASTRA"'
 project = 'DJ STUXNET'
 released = "02026-11-28"
