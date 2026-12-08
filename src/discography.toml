@@ -4879,22 +4879,22 @@ written & recorded by tyler etters and adam j. moore on march 28 2015 at endless
 [[release.tracks]]
 number = 1
 title = 'OS1'
-length = "05:45"
+length = "00:05:45"
 
 [[release.tracks]]
 number = 2
 title = 'OS2'
-length = "04:14"
+length = "00:04:14"
 
 [[release.tracks]]
 number = 3
 title = 'OS3'
-length = "02:01"
+length = "00:02:01"
 
 [[release.tracks]]
 number = 4
 title = 'OS4'
-length = "01:24"
+length = "00:01:24"
 
 [[release.streams]]
 platform = 'Amazon'
@@ -5602,7 +5602,7 @@ length = "00:00:28"
 [[release.tracks]]
 number = 10
 title = 'Awareness is to Watch as the Millions of Drones You Captured Just Walk Away'
-length = "06:06"
+length = "00:06:06"
 
 [[release.tracks]]
 number = 11
