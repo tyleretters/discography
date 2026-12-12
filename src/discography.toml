@@ -1,4 +1,41 @@
 [[release]]
+title = 'REMEMBRANCER 6: "DESIDERIUM"'
+project = 'DJ STUXNET'
+released = "02026-12-11"
+type = 'Mix'
+format = 'Digital'
+role = 'DJ'
+label = 'Intertext'
+mp3 = true
+wav = true
+trackIds = [
+  'Butterfly by Unto Others',
+  'Unravel by Poppy',
+  'Nice and Blue, Pt. 2 by mewithoutYou',
+  'Koyaanisqatsi by Philip Glass',
+  'Crowner by LEVEL NINE & Cosmograph',
+  'Damaged (Antilllas Remix Radio Edit) by Plummet',
+  'Ritual by The Warning',
+  'Azadi (feat. NAVA) by Charlotte de Witte',
+  'Searching for Tomorrow by Coheed and Cambria',
+  'Say It Right by Nelly Furtado',
+  'Running Up That Hill (Violin) by Dramatica',
+  '1, 2 Step (feat. Missy Elliott) by Ciara',
+  'Come See by Belong',
+  'A Brief Moment of Clarity Broke Through the Deafening Hum, But It Was Too Late by Red Sparowes',
+  'Die for You by From Ashes to New',
+  'In Darkness Radiant by Stuxnet',
+  'eyes by LEVEL NINE & Cosmograph',
+]
+notes = 'None.'
+credits = 'STUXNET is Tyler Etters.'
+
+[[release.tracks]]
+number = 1
+title = 'REMEMBRANCER 6: "DESIDERIUM"'
+length = "00:59:18"
+
+[[release]]
 title = 'REMEMBRANCER 5: "PER ASPERA AD ASTRA"'
 project = 'DJ STUXNET'
 released = "02026-11-28"
