@@ -5,7 +5,7 @@ export default tseslint.config(
   eslint.configs.recommended,
   ...tseslint.configs.recommended,
   {
-    ignores: ["dist/", "node_modules/", "src/discography.ts"],
+    ignores: [".claude/", "dist/", "node_modules/", "venv/", "src/discography.ts"],
   },
   {
     files: ["**/*.ts"],
