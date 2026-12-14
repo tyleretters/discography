@@ -25,7 +25,7 @@ trackIds = [
   'I Will Rise by Bonfire',
   'The Grey by Bad Omens',
 ]
-notes = 'None.'
+notes = 'Time, devourer of all things.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
@@ -62,7 +62,7 @@ trackIds = [
   'In Darkness Radiant by Stuxnet',
   'eyes by LEVEL NINE & Cosmograph',
 ]
-notes = 'None.'
+notes = 'Longing.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
@@ -94,7 +94,7 @@ trackIds = [
   'Beautiful by Eminem',
   'This Is Not a Prayer by Uniform',
 ]
-notes = 'None.'
+notes = 'Through hardships to the stars.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
@@ -128,12 +128,7 @@ trackIds = [
   'Ashtray Wasp by Burial',
   'In Response to Stars by Misery Signals',
 ]
-notes = '''
-"Heed," it commands
-"Heed my will"
-"Bleed," it says
-"Bleed you will"
-'''
+notes = 'Fortune favors the bold.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
@@ -164,7 +159,7 @@ trackIds = [
   'Hungover As The Queen In Maida Vale by Godspeed You! Black Emperor',
   'Damage Done by Bleeding Through',
 ]
-notes = 'None.'
+notes = 'Tranquility.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
@@ -208,7 +203,7 @@ trackIds = [
   'Zero Parades by Fernando Cabrera',
   'I Want to make you Smile by NieN'
 ]
-notes = 'None.'
+notes = 'An empire within an empire.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
@@ -252,7 +247,7 @@ trackIds = [
   'Untitled by Rod Modell & Taka Noda',
   'Warm Absence by Ayami Suzuki',
 ]
-notes = 'None.'
+notes = 'Love of fate.'
 credits = 'STUXNET is Tyler Etters.'
 
 [[release.tracks]]
