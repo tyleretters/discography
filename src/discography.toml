@@ -1,4 +1,39 @@
 [[release]]
+title = 'REMEMBRANCER 7: "TEMPUS EDAX RERUM"'
+project = 'DJ STUXNET'
+released = "02026-12-13"
+type = 'Mix'
+format = 'Digital'
+role = 'DJ'
+label = 'Intertext'
+mp3 = true
+wav = true
+trackIds = [
+  'Poison Heart by Ramones',
+  'Rhythm of the Night by Corona',
+  'Coat Check Dream Song by Bright Eyes',
+  "Tears Don't Fall by Bullet for My Valentine",
+  'Rollout (My Business) by Ludacris',
+  'End of You by Poppy, Amy Lee & Courtney LaPlante',
+  'Ancient Sanctuary - Megabot#33 by Lorien Testard',
+  'Straight Up by Paula Abdul',
+  'Crash and Burn by Maggie Lindemann',
+  'Dance Macabre by Ghost',
+  'The Days of the Phoenix by AFI',
+  'Drift by Ix',
+  'Love From The Other Side by Fall Out Boy',
+  'I Will Rise by Bonfire',
+  'The Grey by Bad Omens',
+]
+notes = 'None.'
+credits = 'STUXNET is Tyler Etters.'
+
+[[release.tracks]]
+number = 1
+title = 'REMEMBRANCER 7: "TEMPUS EDAX RERUM"'
+length = "01:01:11"
+
+[[release]]
 title = 'REMEMBRANCER 6: "DESIDERIUM"'
 project = 'DJ STUXNET'
 released = "02026-12-11"
