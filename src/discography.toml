@@ -4741,6 +4741,10 @@ url = 'https://open.spotify.com/album/6TI5MU6WaicHjEuGtCloeW'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=qJ9DB6RT7V0&list=OLAK5uy_khnUjK_jTK1IvTeFhnECZ0jo8OPmztnRY'
 
+[[release.videos]]
+title = 'Arcadian Night Transmissions'
+url = 'https://www.youtube.com/watch?v=1nxAqmzTWs8'
+
 [[release]]
 title = 'the legacy of our lost cause'
 project = 'tyler etters & the northern information movement'
