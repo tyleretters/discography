@@ -1493,6 +1493,10 @@ url = 'https://www.youtube.com/watch?v=in0TuVvVtM4&list=OLAK5uy_mxhSPh8sZUqmL_eG
 platform = 'Untitled Stream'
 url = 'https://untitled.stream/library/project/OC8BNzlxYR75rr8lYxm4V'
 
+[[release.videos]]
+title = 'PINNED IN TIME LIKE BUTTERFLIES BENEATH GLASS'
+url = 'https://www.youtube.com/watch?v=_q6IJhoMvHM'
+
 [[release]]
 title = '𝔓𝔰𝔞𝔩𝔪𝔰'
 slug = 'psalms'
@@ -1966,6 +1970,10 @@ url = 'https://open.spotify.com/album/7mh0Vr0dbBsndXQEHMPrmq'
 
 [[release.streams]]
 platform = 'YouTube'
+url = 'https://www.youtube.com/watch?v=wr4PfhW2S3g'
+
+[[release.videos]]
+title = 'FOXFIRES / KYBALION'
 url = 'https://www.youtube.com/watch?v=wr4PfhW2S3g'
 
 [[release]]
