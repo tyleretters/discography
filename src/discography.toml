@@ -1789,6 +1789,10 @@ url = 'https://open.spotify.com/album/25hvpFd22OSW2wiGwppvkU'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=eQOVQBNpkX4&list=OLAK5uy_mXySQHBDaa8FhjtbR6cKPTSqLDrL310Fo'
 
+[[release.videos]]
+title = 'Hemisphere Sync x Tony MF'
+url = 'https://www.youtube.com/watch?v=X-y5GUZ4K0Q'
+
 [[release]]
 title = 'DISSOLUTION'
 project = 'DJ STUXNET'
@@ -3217,6 +3221,10 @@ url = 'https://open.spotify.com/album/6kZHS99KJvGJCZR5lhLCkz'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=3EX4qPIVT1o&list=OLAK5uy_nX4ypSQVt9eBRsVBQ0gnV9eYQrplE-E7A'
 
+[[release.videos]]
+title = 'Distance'
+url = 'https://www.youtube.com/watch?v=LK9NpQ7QSoo'
+
 [[release]]
 title = 'Radio Free Albemuth'
 project = 'They Became What They Beheld'
@@ -3287,6 +3295,14 @@ url = 'https://open.spotify.com/album/2Omhz8B5g1VbSfqSpUkZOt'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=ZECpF-IEDUw&list=OLAK5uy_nGDIZERWQdqVM4FwqC_5L8jJmAuLzvgfk'
 
+[[release.videos]]
+title = 'Exegesis'
+url = 'https://www.youtube.com/watch?v=rT82FIPARv0'
+
+[[release.videos]]
+title = 'Vast Active Living Intelligence System'
+url = 'https://www.youtube.com/watch?v=UjfD0ztE29w'
+
 [[release]]
 title = 'Rocket Summer'
 project = 'They Became What They Beheld'
@@ -3340,6 +3356,10 @@ url = 'https://open.spotify.com/album/0WTccZ6LBUKA1KYCmcxmHT'
 [[release.streams]]
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=nSTuod8i3oA&list=OLAK5uy_kYF1JbWuZ2J1APNNm_0f0yNF2WLbbtVQ4'
+
+[[release.videos]]
+title = 'Rocket Summer'
+url = 'https://www.youtube.com/watch?v=7fMIaOFiwhM'
 
 [[release]]
 title = 'Respect for the Medium'
@@ -3396,6 +3416,10 @@ url = 'https://open.spotify.com/album/053SZ0lB7HETAPog1o0xeQ'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=yUp-YjxL6AU&list=OLAK5uy_nckMbTHgRNV4JC2NQAdyJfyeKje0Y2Eds'
 
+[[release.videos]]
+title = 'Respect for the Medium'
+url = 'https://www.youtube.com/watch?v=nzW5i-ifn5g'
+
 [[release]]
 title = 'EP3'
 project = 'They Became What They Beheld'
@@ -3451,6 +3475,14 @@ url = 'https://open.spotify.com/album/04oITCytM0DX8HSvqDYQ8f'
 [[release.streams]]
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=Yy0PeHycft0&list=OLAK5uy_lkimFANLq9tP4Ji4rcM9OQDKXgu8s68F4'
+
+[[release.videos]]
+title = 'This changes things'
+url = 'https://www.youtube.com/watch?v=KUUzLrohQWs'
+
+[[release.videos]]
+title = 'Nothing is real anymore'
+url = 'https://www.youtube.com/watch?v=ZDNfHZ7yYz8'
 
 [[release]]
 title = 'IN DARKNESS RADIANT'
@@ -3658,6 +3690,10 @@ url = 'https://open.spotify.com/album/4cCMZUBtMPrCGNv1H37jaP'
 [[release.streams]]
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=frMqtZ9c4u0&list=OLAK5uy_lpd0VhMA9BCkt-7sKKgQOxzR5yx28n7Lg'
+
+[[release.videos]]
+title = 'That was closer to then'
+url = 'https://www.youtube.com/watch?v=mreOK8Fc_8s'
 
 [[release]]
 title = 'Deep State Music'
@@ -4345,6 +4381,10 @@ url = 'https://open.spotify.com/album/3VV1dbNwOz5zZ7YN3RuLjU'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=i0ynniBYrto&list=OLAK5uy_k7d0iRfvZ1cFoSfkHX1rTncaTvt44sTKo'
 
+[[release.videos]]
+title = 'Living Numbers'
+url = 'https://www.youtube.com/watch?v=kJOu9Jf_D2U'
+
 [[release]]
 title = 'EP1'
 project = 'They Became What They Beheld'
@@ -4413,6 +4453,10 @@ url = 'https://open.spotify.com/album/0O2h5MUv7EKTDEvBNGBGr3'
 [[release.streams]]
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=oAOs-j61goA&list=OLAK5uy_n5jqrvL-9PzHsfrMqxg7NV0rSpmDdU3UM'
+
+[[release.videos]]
+title = 'Everything is everywhere now'
+url = 'https://www.youtube.com/watch?v=DxJa3jTeGDA'
 
 [[release]]
 title = 'Synergy Beat Music, Volume 1'

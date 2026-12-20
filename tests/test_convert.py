@@ -17,6 +17,7 @@ from convert import (
     make_track_title,
     order_keys,
     parse_length_seconds,
+    parse_youtube_id,
     tomllib,
     validate_release,
 )
@@ -274,6 +275,44 @@ class TestEnrichRelease:
         assert len(result["streams"][0]["id"]) == 64
 
 
+    def test_enriches_videos(self):
+        release = _make_release()
+        release["videos"] = [{"title": "Track One", "url": "https://www.youtube.com/watch?v=X-y5GUZ4K0Q"}]
+        video = enrich_release(release)["videos"][0]
+        assert video["youtube_id"] == "X-y5GUZ4K0Q"
+        assert video["embed_url"] == "https://www.youtube.com/embed/X-y5GUZ4K0Q"
+        assert video["id"] == make_id("Test ProjectTest AlbumX-y5GUZ4K0Q")
+
+    def test_video_missing_url(self):
+        release = _make_release()
+        release["videos"] = [{"title": "Track One"}]
+        with pytest.raises(ValueError, match="Video missing required field 'url'"):
+            enrich_release(release)
+
+
+# --- parse_youtube_id ---
+
+
+class TestParseYoutubeId:
+    def test_watch_url(self):
+        assert parse_youtube_id("https://www.youtube.com/watch?v=nzW5i-ifn5g") == "nzW5i-ifn5g"
+
+    def test_watch_url_with_params(self):
+        assert parse_youtube_id("https://www.youtube.com/watch?v=mreOK8Fc_8s&t=10") == "mreOK8Fc_8s"
+
+    def test_short_url(self):
+        assert parse_youtube_id("https://youtu.be/7fMIaOFiwhM?si=abc") == "7fMIaOFiwhM"
+
+    def test_rejects_playlist_and_other_hosts(self):
+        for url in (
+            "https://www.youtube.com/playlist?list=OLAK5uy_abc",
+            "https://vimeo.com/123456789",
+            "https://www.youtube.com/watch?v=short",
+        ):
+            with pytest.raises(ValueError, match="Not a YouTube video URL"):
+                parse_youtube_id(url)
+
+
 # --- toml_emit ---
 
 
@@ -281,6 +320,7 @@ class TestTomlEmit:
     def test_round_trips_a_release(self):
         release = _make_release(notes="Line one\nLine two\n")
         release["streams"] = [{"platform": "Bandcamp", "url": "https://x.example/a?b=1&c=2"}]
+        release["videos"] = [{"title": "Track One", "url": "https://www.youtube.com/watch?v=X-y5GUZ4K0Q"}]
         parsed = tomllib.loads(toml_emit.dump_releases([release]))["release"][0]
         assert order_keys(parsed) == order_keys(release)
 

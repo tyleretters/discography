@@ -23,11 +23,11 @@ DIR_PATH = os.path.dirname(os.path.realpath(__file__))
 TOML_PATH = os.path.join(DIR_PATH, "discography.toml")
 TS_PATH = os.path.join(DIR_PATH, "discography.ts")
 
-# toml puts arrays of tables after every scalar key, so tracks and streams
+# toml puts arrays of tables after every scalar key, so tracks, streams and videos
 # always parse last. restore the source order to keep the output stable.
 KEY_ORDER = [
   "title", "slug", "project", "released", "type", "format", "role", "label",
-  "mp3", "wav", "trackIds", "tracks", "streams", "monospaceNotes", "notes", "credits",
+  "mp3", "wav", "trackIds", "tracks", "streams", "videos", "monospaceNotes", "notes", "credits",
 ]
 
 SPECIAL_SLUG_MAPS = {
@@ -43,6 +43,10 @@ SPECIAL_TITLE_MAPS = {
 
 VALID_TYPES = {"Mix", "LP", "EP", "Single", "OST", "Compilation", "Triple LP", "Demo", "Anthology"}
 VALID_FORMATS = {"Digital", "CD-R", "Vinyl", "CD", "CD, Digital", "Cassette, Digital"}
+# a music video's url: a youtube watch or short link with an 11-character id
+YOUTUBE_URL_RE = re.compile(r"^https://(?:www\.youtube\.com/watch\?v=|youtu\.be/)([A-Za-z0-9_-]{11})(?:[&?].*)?$")
+YOUTUBE_EMBED_BASE_URL = "https://www.youtube.com/embed/"
+
 VALID_ROLES = {"DJ", "Artist", "Producer", "Musician", "Band Member", "Principal Musician", "Operator"}
 
 
@@ -96,6 +100,14 @@ def make_html_paragraphs(text: str) -> str:
   text = "<p>" + text + "</p>"
   text = text.replace("\n", "</p><p>")
   return text
+
+
+def parse_youtube_id(url: str) -> str:
+  """Return the video id of a youtube watch or youtu.be url."""
+  match = YOUTUBE_URL_RE.match(url)
+  if not match:
+    raise ValueError(f"Not a YouTube video URL: {url}")
+  return match.group(1)
 
 
 def cdn_path(project_slug: str, release_slug: str) -> str:
@@ -191,6 +203,17 @@ def enrich_release(release: dict[str, Any]) -> dict[str, Any]:
   if "streams" in release:
     for stream in release["streams"]:
       stream["id"] = make_id(release["project"] + release["title"] + stream["platform"])
+
+  # music videos are embedded on the release page, so expose the youtube id
+  if "videos" in release:
+    for video in release["videos"]:
+      for field in ("title", "url"):
+        if field not in video:
+          raise ValueError(f"Video missing required field '{field}': {release['title']}")
+      youtube_id = parse_youtube_id(video["url"])
+      video["youtube_id"] = youtube_id
+      video["embed_url"] = YOUTUBE_EMBED_BASE_URL + youtube_id
+      video["id"] = make_id(release["project"] + release["title"] + youtube_id)
 
   return release
 

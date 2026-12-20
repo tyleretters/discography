@@ -12,7 +12,7 @@ prose, ascii art, and key blocks into unreadable single-line values.
 from typing import Any
 
 # keys that hold a list of sub-tables, in emit order
-TABLE_KEYS = ("tracks", "streams")
+TABLE_KEYS = ("tracks", "streams", "videos")
 
 # these values must stay strings. unquoted, toml reads "02026-07-04" as a date
 # and "00:01:10" as a local time, which changes the type of the output json.
