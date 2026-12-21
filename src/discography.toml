@@ -4640,6 +4640,10 @@ url = 'https://open.spotify.com/album/0ynd2S883zsBUNKA5cKZK8'
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=U4WW5x3a4kw&list=OLAK5uy_kH23BzGril-nWMYZOJzBuXB0CxWUGJq7o'
 
+[[release.videos]]
+title = 'Arcadian Night Transmissions'
+url = 'https://www.youtube.com/watch?v=1nxAqmzTWs8'
+
 [[release]]
 title = 'dispatches from the prime meridian'
 project = 'tyler etters & the northern information movement'
@@ -4740,10 +4744,6 @@ url = 'https://open.spotify.com/album/6TI5MU6WaicHjEuGtCloeW'
 [[release.streams]]
 platform = 'YouTube'
 url = 'https://www.youtube.com/watch?v=qJ9DB6RT7V0&list=OLAK5uy_khnUjK_jTK1IvTeFhnECZ0jo8OPmztnRY'
-
-[[release.videos]]
-title = 'Arcadian Night Transmissions'
-url = 'https://www.youtube.com/watch?v=1nxAqmzTWs8'
 
 [[release]]
 title = 'the legacy of our lost cause'
