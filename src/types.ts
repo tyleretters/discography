@@ -18,6 +18,7 @@ export interface Release {
   tracks: Array<Track>
   trackIds?: string[]
   streams?: Array<Stream>
+  videos?: Array<Video>
   monospaceNotes?: boolean
   notes: string
   credits: string
@@ -42,5 +43,13 @@ export interface Track {
 export interface Stream {
   platform: string
   url: string
+  id: string
+}
+
+export interface Video {
+  title: string
+  url: string
+  youtube_id: string
+  embed_url: string
   id: string
 }

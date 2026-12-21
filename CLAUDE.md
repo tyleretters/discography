@@ -51,6 +51,7 @@ npm publish        # Publish to npm (auto-builds via prepublishOnly)
 - **Cover URLs**: Auto-generated from CDN base + project slug + release slug
 - **Notes**: `notes` is required and always a string. TOML has no null, so a release with nothing to say uses `"None."`, which is displayed to the user
 - **Streams**: Optional - not all releases have streaming platform URLs
+- **Videos**: Optional - music videos uploaded to Tyler's own YouTube channel (`@tyler.etters`), not the auto-generated "Topic" uploads that the distributor syndicates. Those belong in `streams` as the `YouTube` platform
 - **Artistic content**: Some releases contain SSH keys or other technical artifacts as art; these are intentional
 
 ## Editing discography.toml
@@ -59,8 +60,8 @@ The file is hand-edited, so follow the conventions the emitter writes:
 
 - **Always quote `released` and `length`.** Unquoted, TOML reads `02026-07-04` as a date and `00:01:10` as a local time. Both feed the SHA256 IDs, so a type change silently churns every hash.
 - **Use `'''` literal strings for multi-line prose, notes, and ASCII art.** Literal strings do not process escapes, so backslashes and quotes survive. A value that contains `'''` cannot be written this way.
-- Each release is a `[[release]]` table. Tracks and streams are `[[release.tracks]]` and `[[release.streams]]`.
-- TOML requires sub-tables after all scalar keys of their parent, so `tracks` and `streams` always come last in the file. `convert.py` restores the canonical key order (`KEY_ORDER`) when it loads, which keeps the generated output stable.
+- Each release is a `[[release]]` table. Tracks, streams and videos are `[[release.tracks]]`, `[[release.streams]]` and `[[release.videos]]`.
+- TOML requires sub-tables after all scalar keys of their parent, so `tracks`, `streams` and `videos` always come last in the file. `convert.py` restores the canonical key order (`KEY_ORDER`) when it loads, which keeps the generated output stable.
 - Order is document order. Newest releases go at the top.
 
 ## Validation
@@ -72,6 +73,7 @@ The converter validates each release at build time:
 - `format` must be one of: Digital, CD-R, Vinyl, CD, `CD, Digital`, `Cassette, Digital`
 - `role` must be one of: DJ, Artist, Producer, Musician, Band Member, Principal Musician, Operator
 - `mp3` and `wav` must be booleans
+- Each video needs `title` and `url`, and `url` must be a YouTube watch or `youtu.be` link to one video
 
 `test_id_fingerprint_is_stable` in `tests/test_convert.py` pins the count and a SHA256 of every generated ID. Any data change that adds or edits releases, tracks, or streams fails it on purpose. Confirm the change was intended, then update both values.
 
@@ -83,9 +85,10 @@ Each release in `discography.toml` has:
 - `mp3`, `wav` (booleans for availability)
 - `tracks[]` with `number`, `title`, `length`; compilations also include per-track `artist`
 - `streams[]` with `platform`, `url`
+- `videos[]` with `title`, `url` (music videos; `title` is usually the track title)
 - `notes`, `credits`
 
-The converter enriches these with `*_slug`, `*_url`, `runtime`, and `id` fields.
+The converter enriches these with `*_slug`, `*_url`, `runtime`, and `id` fields. Each video also gets `youtube_id` and `embed_url`.
 
 ## Adding a Compilation
 
