@@ -4145,37 +4145,7 @@ label = 'Intertext'
 mp3 = true
 wav = true
 monospaceNotes = true
-notes = '''
-% ssh-keygen -t ed25519
-Generating public/private ed25519 key pair.
-Enter file in which to save the key (/Users/mbp/.ssh/id_ed25519):
-Enter passphrase (empty for no passphrase):
-Enter same passphrase again:
-Your identification has been saved in /Users/mbp/.ssh/id_ed25519.
-Your public key has been saved in /Users/mbp/.ssh/id_ed25519.pub.
-The key fingerprint is:
-SHA256:0kv7znEhupmnDG+eyQAwWNgt8kwKzosGi4hpAmtf7HY mbp@mbp
-The key's randomart image is:
-+--[ED25519 256]--+
-| o..             |
-|+o+ .            |
-|=*o.             |
-|+ooo   .         |
-|B+. o . S . .    |
-|X=   + o + . .   |
-|= . o o + . .    |
-|   . o E.O.o     |
-|    . .o%++      |
-+----[SHA256]-----+
-% cat /Users/mbp/.ssh/id_ed25519
------BEGIN OPENSSH PRIVATE KEY-----
-b3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAAAMwAAAAtzc2gtZW
-QyNTUxOQAAACDIR6QeH9ppP9f9xexpPOx0xAmGzWcU3SwBjSl7OZh1zgAAAJB79qzIe/as
-yAAAAAtzc2gtZWQyNTUxOQAAACDIR6QeH9ppP9f9xexpPOx0xAmGzWcU3SwBjSl7OZh1zg
-AAAEA1ic72mxJXRvpnU74JYkpnyQ+RhVHBnNLmuSpq4YcQY8hHpB4f2mk/1/3F7Gk87HTE
-CYbNZxTdLAGNKXs5mHXOAAAAB21icEBtYnABAgMEBQY=
------END OPENSSH PRIVATE KEY-----
-'''
+notes_file = 'ascii/cipher-suite-demo.txt'
 credits = '''
 STUXNET is Tyler Etters.
 '''
@@ -5353,7 +5323,7 @@ label = 'Endless Field Studios'
 mp3 = false
 wav = false
 monospaceNotes = true
-notes_file = 'notes/the-geometrie-of-our-lost-cause.txt'
+notes_file = 'ascii/the-geometrie-of-our-lost-cause.txt'
 credits = '''
 written & recorded by tyler etters from october 2012 through december 2012 at endless field studios.
 '''

@@ -18,7 +18,7 @@
   ],
   "scripts": {
     "convert": "python3 src/convert.py",
-    "build": "npm run convert && vite build && tsc && cp ./src/discography.toml ./dist/discography.toml && cp -R ./src/notes ./dist/",
+    "build": "npm run convert && vite build && tsc && cp ./src/discography.toml ./dist/discography.toml && cp -R ./src/ascii ./dist/",
     "prepublishOnly": "npm run build",
     "lint": "eslint . && ruff check src/",
     "lint:fix": "eslint --fix . && ruff check --fix src/"

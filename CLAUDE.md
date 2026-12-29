@@ -35,7 +35,7 @@ npm publish        # Publish to npm (auto-builds via prepublishOnly)
 ## Project Structure
 
 - `src/discography.toml` - Source of truth for all release data
-- `src/notes/` - Notes that TOML can't hold as they are, such as ASCII art. `notes_file` points here
+- `src/ascii/` - ASCII art and terminal output for release notes, one plain text file per release. `notes_file` points here
 - `src/convert.py` - Converts TOML to TypeScript, enriches data with slugs, URLs, and IDs
 - `src/toml_emit.py` - Writes release data as readable TOML, used by the scraper
 - `src/scrape_bandcamp.py` - Scrapes a Bandcamp album page and generates a discography.toml entry
@@ -62,7 +62,8 @@ npm publish        # Publish to npm (auto-builds via prepublishOnly)
 The file is hand-edited, so follow the conventions the emitter writes:
 
 - **Always quote `released` and `length`.** Unquoted, TOML reads `02026-07-04` as a date and `00:01:10` as a local time. Both feed the SHA256 IDs, so a type change silently churns every hash.
-- **Use `'''` literal strings for multi-line prose, notes, and ASCII art.** Literal strings do not process escapes, so backslashes and quotes survive. A value that contains `'''` cannot be written this way. Put it in a plain text file in `src/notes/` and set `notes_file = 'notes/<release-slug>.txt'` instead of `notes`, so art keeps its shape in the source.
+- **Use `'''` literal strings for multi-line prose and notes.** Literal strings do not process escapes, so backslashes and quotes survive.
+- **Put ASCII art in `src/ascii/<release-slug>.txt`.** Set `notes_file = 'ascii/<release-slug>.txt'` instead of `notes`, with `monospaceNotes = true`.
 - Each release is a `[[release]]` table. Tracks, streams and videos are `[[release.tracks]]`, `[[release.streams]]` and `[[release.videos]]`.
 - TOML requires sub-tables after all scalar keys of their parent, so `tracks`, `streams` and `videos` always come last in the file. `convert.py` restores the canonical key order (`KEY_ORDER`) when it loads, which keeps the generated output stable.
 - Order is document order. Newest releases go at the top.
