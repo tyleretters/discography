@@ -123,6 +123,21 @@ def order_keys(release: dict[str, Any]) -> dict[str, Any]:
   return ordered
 
 
+def load_releases(path: str = TOML_PATH) -> list[dict[str, Any]]:
+  """Load the releases, reading the text of each notes_file into notes."""
+  # tomllib needs the file in binary mode
+  with open(path, "rb") as toml_file:
+    releases = tomllib.load(toml_file).get("release", [])
+  for release in releases:
+    if "notes_file" in release:
+      if "notes" in release:
+        raise ValueError(f"Release has both notes and notes_file: {release.get('title', 'unknown')}")
+      notes_path = os.path.join(os.path.dirname(path), release.pop("notes_file"))
+      with open(notes_path, encoding="utf-8") as notes_file:
+        release["notes"] = notes_file.read()
+  return releases
+
+
 def validate_release(release: dict[str, Any]) -> None:
   """Validate required fields and field values for a release."""
   title = release.get("title", "unknown")
@@ -219,15 +234,17 @@ def enrich_release(release: dict[str, Any]) -> dict[str, Any]:
 
 
 def main() -> None:
-  # load data. tomllib needs the file in binary mode
+  # load data
   try:
-    with open(TOML_PATH, "rb") as toml_file:
-      data = tomllib.load(toml_file).get("release")
-  except FileNotFoundError:
-    print(f"Error: Could not find {TOML_PATH}", file=sys.stderr)
+    data = load_releases()
+  except FileNotFoundError as e:
+    print(f"Error: Could not find {e.filename}", file=sys.stderr)
     sys.exit(1)
   except tomllib.TOMLDecodeError as e:
     print(f"Error: Invalid TOML in {TOML_PATH}: {e}", file=sys.stderr)
+    sys.exit(1)
+  except ValueError as e:
+    print(f"Error: {e}", file=sys.stderr)
     sys.exit(1)
 
   if not data:
