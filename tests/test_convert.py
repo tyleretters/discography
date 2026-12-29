@@ -2,6 +2,7 @@
 
 import hashlib
 import os
+import re
 
 import pytest
 
@@ -380,4 +381,13 @@ class TestDiscographyToml:
                 ids.append(stream["id"])
         fingerprint = hashlib.sha256("".join(ids).encode("utf-8")).hexdigest()
         assert len(ids) == 917
-        assert fingerprint == "4d6e36df2ae80ba0e9244096cafe2e569dff4065e1600900e7d20870f82ef92f"
+        assert fingerprint == "a831c80278949a2b567196a6bc0fd68a855a6da4c56b1bb2d4090b3570a7c125"
+
+    def test_no_curly_quotes_or_ellipsis_characters(self):
+        """The site's posts are built from this file and use straight quotes."""
+        found = [
+            release["title"]
+            for release in self._load()
+            if re.search("[\u2018\u2019\u201c\u201d\u2026]", str(release))
+        ]
+        assert found == []
