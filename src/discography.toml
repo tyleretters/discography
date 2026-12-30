@@ -1498,6 +1498,10 @@ platform = 'Deezer'
 url = 'https://www.deezer.com/album/782137211'
 
 [[release.streams]]
+platform = 'Spotify'
+url = 'https://open.spotify.com/album/7rO17eyaaVcLu3OiGJXuag'
+
+[[release.streams]]
 platform = 'YouTube'
 url = 'https://www.youtube.com/playlist?list=OLAK5uy_ltJ8M_fxhMPsKm4CWdgIodTY7QiyKxFR4'
 
@@ -4025,6 +4029,10 @@ url = 'https://music.apple.com/us/album/long-live-the-lost-ones/1566164442'
 [[release.streams]]
 platform = 'Deezer'
 url = 'https://www.deezer.com/album/228050162'
+
+[[release.streams]]
+platform = 'Spotify'
+url = 'https://open.spotify.com/album/7bhBgc1uvSJ59BATJs5ENR'
 
 [[release.streams]]
 platform = 'YouTube'
