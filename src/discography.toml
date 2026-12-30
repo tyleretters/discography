@@ -1948,8 +1948,8 @@ type = 'EP'
 format = 'Digital'
 role = 'Operator'
 label = 'Intertext'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 "The inferno of the living is not something that will be; if there is one, it is what is already here, the inferno where we live every day, that we form by being together. There are two ways to escape suffering it. The first is easy for many: accept the inferno and become such a part of it that you can no longer see it. The second is risky and demands constant vigilance and apprehension: seek and learn to recognize who and what, in the midst of inferno, are not inferno, then make them endure, give them space."
 ― Italo Calvino, Invisible Cities
@@ -3727,8 +3727,8 @@ type = 'Triple LP'
 format = 'Digital'
 role = 'Band Member'
 label = 'Map Corps'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 Over the course of their first journey (which started months before they realized they would become a band), the humans created many auditory things together and separately. Some of this was good but had found itself in a "stuck" state. Some things extended a bit earlier than the boundary of acquaintance but felt appropriate for inclusion. At any rate, both humans were in an exorcising mood. They decided it was time to release these peach fuzz laden demons. The exorcism exercise would be comprised of a continuous sort of mix tape or DJ mix containing these demons occupying the auditory plane.
 As is becoming their custom, the humans again took turns weaving the structures. This time the structures were on a somewhat larger scale. They pulled in beats, basslines, melodies, and scraps of texture. Both humans expected the final product to be quite rhythmic and beat-driven. To their credit, this does appear to accurately describe much of what the three of us arrived at. They did manage to sneak in some free-meter synth jams, which provided some loose [a]rhythmic accompaniment to the more musically adherent elements.
@@ -3755,8 +3755,8 @@ type = 'Triple LP'
 format = 'Digital'
 role = 'Band Member'
 label = 'Map Corps'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 Dub is a refraction of alien consciousness
 Flash Crash was approaching. The folks running the event wanted dub in their interstitial program. I complied.
@@ -3791,8 +3791,8 @@ type = 'Triple LP'
 format = 'Digital'
 role = 'Band Member'
 label = 'Map Corps'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 It began with failure.
 Both humans had, at different times, come into ownership of the same model of a powered synthesizer enclosure. At different times, the power supply of either enclosure failed in identical fashion. The second time, the steward of the enclosure discovered that the power supply had, in fact, not completely failed. It could still deliver some power, albeit at an attenuated amperage. Perhaps as a test, perhaps enthused at the novelty of the small enclosure, perhaps simply to amuse himself, he assembled a nonsensical menagerie of modules.
@@ -4297,8 +4297,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Intertext'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 -13,800,000,000: the universe forms.
 -4,500,000,000: the moon forms.
@@ -4543,8 +4543,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter ix
@@ -4660,8 +4660,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter viii
@@ -4761,8 +4761,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter vii
@@ -4861,8 +4861,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter vi
@@ -4991,8 +4991,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Band Member'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter v
@@ -5059,8 +5059,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter iv
@@ -5186,8 +5186,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter iii
@@ -5255,8 +5255,8 @@ type = 'LP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 - - - - - - - - - -
 chapter ii
@@ -5352,8 +5352,8 @@ type = 'LP'
 format = 'Cassette, Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 monospaceNotes = true
 notes_file = 'ascii/the-geometrie-of-our-lost-cause.txt'
 credits = '''
@@ -5402,8 +5402,8 @@ type = 'EP'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 ...and the world forces you out once again, return to the highways, return to the endless fields; that word, prolegomenon, appeared in my dreams some time ago, immemorial, i didn't even know what the word was or what it meant, or even how to spell or pronounce it; 'prolegomenon,'; i knew only the feeling of it upon my tounge, the sound of it reflecting off the walls, the feeling it would impress upon me while reading it, i tried writing it down but failed many times, i couldn't triangulate the syllables but all evidence pointed towards it's existence... and then one night i stumbled accross it, wikipedia again, probably, just like connectedness locus, an anonymous entry that may or may not be credible and accurate - whatever the case, the word is correct, a descendent perhaps of some greek warlord but this time transposed three centuries forward into a neon dusk where houses are constructed with html, the past continues to be reframed by the present, history is writen by the victors while our dreams steadily wind down and we fall apart, our social network spreads thin as we flee, to the dissident corners of this fallen world, in my battered attempt to fix this battered language, we bum each other our entire lives, and my father entered rem sleep; and i forgot my closest friend's name; and my mother flew to the afar north; to dance where the sumacs still grow. let us sing that truth whispered is truth betrayed, for an elephant never forgets: to arms! to arms! and we still fall apart. replication - repeating days - we are bloated and weak here in the states. tidal synths. royal timbral waves. a series of events leading up to a cataclysmic demise, microburst dreams, echoes from a standstill destiny, there is no death, only reorganization...
 '''
@@ -5443,8 +5443,8 @@ type = 'LP'
 format = 'CD, Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 Beyond the northern wastelands where dreams go to be forgotten, where the legendary high tension power lines march into tangled heaps of wreckage, where rusty salt barges sputter about and dissolve away, where billboards vomit dusky portents of express oil changes, where steadfast location engineering generates an inadvertent legacy, where lonely stands of pines filter incandescent and nuclear light, where time mirages dot the coast line, where we don poisonous armor to ward off strange flying creatures, where a crisis of destinies pulls us away and into the darkness yet again, where our hand made dream catchers from childhood clink-clank into one another and crumble apart, where words and worlds whisper, where owls still gather in schools and sing in 7/4 to an embryonic moon, where the past and the future, both forever ungrasped, are forfeited to the bigwigs and their brokers, where great oak trees are chainsawed into heaps of hallucinating sawdust, where hacking the akashic records is the only option to escape the crucible, where you awaken on warm and sparsely populated shores to find your initials carved into each piece of driftwood, where the violinist of the moon vanishes before the final note is bowed, where the cicada must sing before you can return home, where a truer form unfurls as the great wings of metamorphosis engulf the emerald skies, the dreams of Connectedness Locus are spun and Terraforms can be heard.
 '''
@@ -5514,8 +5514,8 @@ type = 'Single'
 format = 'Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 ...was recorded on a rainy January afternoon in one of the back rooms of Swing State, a small art & music venue in the northern wastes of Illinois. The entire operation was executed on an analog reel-to-reel device.
 "It makes you listen with your ears, rather than your eyes," Isaac said as he loaded the magnetic tapes. My jaw hit the floor. Somewhere, miles away, my computer was steadily collecting a fine layer of dust.
@@ -5665,8 +5665,8 @@ type = 'LP'
 format = 'CD, Digital'
 role = 'Principal Musician'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 As Quippolous Codes Quietly Count is a journey through prismatic mists of somnolence and destiny, gates of shimmering keyboard harmonics, mold-emblazoned percussives, and delerious, sludge-filled wastelands where only the foolish and the brave trek. Recorded over the course of 2 years, the album could easily be mistaken for an impressionistic account of a journey through space amidst a fleet of ghost ships.
 '''
@@ -5756,8 +5756,8 @@ type = 'EP'
 format = 'CD, Digital'
 role = 'Band Member'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 None.
 '''
@@ -5803,7 +5803,7 @@ type = 'LP'
 format = 'CD, Digital'
 role = 'Band Member'
 label = 'Karma Productions'
-mp3 = false
+mp3 = true
 wav = false
 notes = '''
 None.
@@ -5886,8 +5886,8 @@ type = 'Single'
 format = 'CD'
 role = 'Principal Musician'
 label = 'Independent'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 None.
 '''
@@ -5908,8 +5908,8 @@ type = 'Single'
 format = 'CD-R'
 role = 'Principal Musician'
 label = 'Independent'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 None.
 '''
@@ -5930,7 +5930,7 @@ type = 'LP'
 format = 'CD-R'
 role = 'Principal Musician'
 label = 'Independent'
-mp3 = false
+mp3 = true
 wav = false
 notes = '''
 None.
@@ -6002,7 +6002,7 @@ type = 'LP'
 format = 'CD'
 role = 'Band Member'
 label = 'Endless Field Studios'
-mp3 = false
+mp3 = true
 wav = false
 notes = '''
 None.
@@ -6089,8 +6089,8 @@ type = 'Single'
 format = 'CD-R'
 role = 'Band Member'
 label = 'Endless Field Studios'
-mp3 = false
-wav = false
+mp3 = true
+wav = true
 notes = '''
 None.
 '''
@@ -6100,7 +6100,7 @@ Ix is Paul Petrosyan and Tyler Etters. All music written, performed, and enginee
 
 [[release.tracks]]
 number = 1
-title = 'Yet These Memories Isoalted Us'
+title = 'Yet These Memories Isolated Us'
 length = "00:04:37"
 
 [[release.tracks]]
@@ -6121,7 +6121,7 @@ type = 'LP'
 format = 'CD-R'
 role = 'Principal Musician'
 label = 'Independent'
-mp3 = false
+mp3 = true
 wav = false
 notes = '''
 None.
@@ -6173,7 +6173,7 @@ type = 'EP'
 format = 'CD-R'
 role = 'Band Member'
 label = 'Independent'
-mp3 = false
+mp3 = true
 wav = false
 notes = '''
 None.

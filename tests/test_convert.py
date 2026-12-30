@@ -381,7 +381,7 @@ class TestDiscographyToml:
                 ids.append(stream["id"])
         fingerprint = hashlib.sha256("".join(ids).encode("utf-8")).hexdigest()
         assert len(ids) == 925
-        assert fingerprint == "2ccf055a615c42483037925dfa9b1864ba3564f5b4c7d4bf9a86618245e5a6c7"
+        assert fingerprint == "b907d7c0d9e68bee0f7abf1f8ed5e6ec450a6187f366a099ebe86d421a9e92e1"
 
     def test_no_curly_quotes_or_ellipsis_characters(self):
         """The site's posts are built from this file and use straight quotes."""
