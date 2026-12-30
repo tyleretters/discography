@@ -3869,6 +3869,22 @@ number = 3
 title = 'information about the type of dangerous substances'
 length = "00:19:16"
 
+[[release.streams]]
+platform = 'Apple Music'
+url = 'https://music.apple.com/us/album/human-interference-task-force/1578424297'
+
+[[release.streams]]
+platform = 'Bandcamp'
+url = 'https://stuxnet.bandcamp.com/album/human-interference-task-force'
+
+[[release.streams]]
+platform = 'Spotify'
+url = 'https://open.spotify.com/album/2VYKkGw0NL5PDeglcCDAuf'
+
+[[release.streams]]
+platform = 'YouTube'
+url = 'https://www.youtube.com/playlist?list=OLAK5uy_m7eLXOPKTXHcZxNA-J5pPfO38TXPFQmj8'
+
 [[release]]
 title = 'COUNTERSURVEILLANCE'
 project = 'STUXNET'
