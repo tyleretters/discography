@@ -1341,6 +1341,10 @@ platform = 'Bandcamp'
 url = 'https://stuxnet.bandcamp.com/album/the-vulgar-fractions-walkaway-hailstone-numbers'
 
 [[release.streams]]
+platform = 'Deezer'
+url = 'https://www.deezer.com/album/782156161'
+
+[[release.streams]]
 platform = 'Spotify'
 url = 'https://open.spotify.com/album/4dzMcOikxsG64esyJDO4Vv'
 
@@ -1386,6 +1390,10 @@ url = 'https://music.apple.com/us/album/the-vulgar-fractions-cold-wars-hyperstit
 [[release.streams]]
 platform = 'Bandcamp'
 url = 'https://stuxnet.bandcamp.com/album/the-vulgar-fractions-cold-wars-hyperstition'
+
+[[release.streams]]
+platform = 'Deezer'
+url = 'https://www.deezer.com/album/782156451'
 
 [[release.streams]]
 platform = 'Spotify'
@@ -1435,6 +1443,10 @@ platform = 'Bandcamp'
 url = 'https://stuxnet.bandcamp.com/album/the-vulgar-fractions-error-boundary-inland-empires'
 
 [[release.streams]]
+platform = 'Deezer'
+url = 'https://www.deezer.com/album/782156671'
+
+[[release.streams]]
 platform = 'Spotify'
 url = 'https://open.spotify.com/album/2gDHClmCV3sS19CRZBMfxj'
 
@@ -1482,12 +1494,16 @@ platform = 'Bandcamp'
 url = 'https://stuxnet.bandcamp.com/album/the-vulgar-fractions-pinned-in-time-like-butterflies-beneath-glass-apothecary'
 
 [[release.streams]]
+platform = 'Deezer'
+url = 'https://www.deezer.com/album/782137211'
+
+[[release.streams]]
 platform = 'Spotify'
-url = 'https://open.spotify.com/album/5hlcD3uU8d0dbmqQULdlIg'
+url = 'https://open.spotify.com/album/7rO17eyaaVcLu3OiGJXuag'
 
 [[release.streams]]
 platform = 'YouTube'
-url = 'https://www.youtube.com/watch?v=in0TuVvVtM4&list=OLAK5uy_mxhSPh8sZUqmL_eGmT0BzP3qa5EK6SQRE'
+url = 'https://www.youtube.com/playlist?list=OLAK5uy_ltJ8M_fxhMPsKm4CWdgIodTY7QiyKxFR4'
 
 [[release.streams]]
 platform = 'Untitled Stream'
@@ -3293,7 +3309,7 @@ url = 'https://theybecamewhattheybeheld.bandcamp.com/album/radio-free-albemuth'
 
 [[release.streams]]
 platform = 'Deezer'
-url = 'https://www.deezer.com/us/artist/263724261'
+url = 'https://www.deezer.com/album/592687442'
 
 [[release.streams]]
 platform = 'Spotify'
@@ -3853,6 +3869,22 @@ number = 3
 title = 'information about the type of dangerous substances'
 length = "00:19:16"
 
+[[release.streams]]
+platform = 'Apple Music'
+url = 'https://music.apple.com/us/album/human-interference-task-force/1578424297'
+
+[[release.streams]]
+platform = 'Bandcamp'
+url = 'https://stuxnet.bandcamp.com/album/human-interference-task-force'
+
+[[release.streams]]
+platform = 'Spotify'
+url = 'https://open.spotify.com/album/2VYKkGw0NL5PDeglcCDAuf'
+
+[[release.streams]]
+platform = 'YouTube'
+url = 'https://www.youtube.com/playlist?list=OLAK5uy_m7eLXOPKTXHcZxNA-J5pPfO38TXPFQmj8'
+
 [[release]]
 title = 'COUNTERSURVEILLANCE'
 project = 'STUXNET'
@@ -4008,19 +4040,19 @@ url = 'https://stuxnet.bandcamp.com/album/long-live-the-lost-ones'
 
 [[release.streams]]
 platform = 'Apple Music'
-url = 'https://music.apple.com/us/album/fade-scatter-replicate-ep/1678223798'
+url = 'https://music.apple.com/us/album/long-live-the-lost-ones/1566164442'
 
 [[release.streams]]
 platform = 'Deezer'
-url = 'https://www.deezer.com/album/419915087'
+url = 'https://www.deezer.com/album/228050162'
 
 [[release.streams]]
 platform = 'Spotify'
-url = 'https://open.spotify.com/album/2lYuoDyy8iFJ54pGXGBBXT'
+url = 'https://open.spotify.com/album/7bhBgc1uvSJ59BATJs5ENR'
 
 [[release.streams]]
 platform = 'YouTube'
-url = 'https://www.youtube.com/watch?v=maPhkV6wzLk&list=OLAK5uy_kfSHFbyXXaeLYHo8gPk1NcTuRbaoBNUfY'
+url = 'https://www.youtube.com/playlist?list=OLAK5uy_nNcJAhxYzLCWaDCLMZ3dHZVTLlKUFIozY'
 
 [[release]]
 title = "TIME'S FIREWALL (demo)"
