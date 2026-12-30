@@ -1498,12 +1498,8 @@ platform = 'Deezer'
 url = 'https://www.deezer.com/album/782137211'
 
 [[release.streams]]
-platform = 'Spotify'
-url = 'https://open.spotify.com/album/5hlcD3uU8d0dbmqQULdlIg'
-
-[[release.streams]]
 platform = 'YouTube'
-url = 'https://www.youtube.com/watch?v=in0TuVvVtM4&list=OLAK5uy_mxhSPh8sZUqmL_eGmT0BzP3qa5EK6SQRE'
+url = 'https://www.youtube.com/playlist?list=OLAK5uy_ltJ8M_fxhMPsKm4CWdgIodTY7QiyKxFR4'
 
 [[release.streams]]
 platform = 'Untitled Stream'
@@ -4031,12 +4027,8 @@ platform = 'Deezer'
 url = 'https://www.deezer.com/album/228050162'
 
 [[release.streams]]
-platform = 'Spotify'
-url = 'https://open.spotify.com/album/2lYuoDyy8iFJ54pGXGBBXT'
-
-[[release.streams]]
 platform = 'YouTube'
-url = 'https://www.youtube.com/watch?v=maPhkV6wzLk&list=OLAK5uy_kfSHFbyXXaeLYHo8gPk1NcTuRbaoBNUfY'
+url = 'https://www.youtube.com/playlist?list=OLAK5uy_nNcJAhxYzLCWaDCLMZ3dHZVTLlKUFIozY'
 
 [[release]]
 title = "TIME'S FIREWALL (demo)"
